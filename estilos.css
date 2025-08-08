@@ -1,0 +1,42 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    font-family: sans-serif;
+    color: white;
+}
+
+#fondo {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    transition: background-image 1s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#contenido {
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#reloj {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+#iconos a {
+    margin: 0 10px;
+    display: inline-block;
+}
+
+#iconos img {
+    width: 48px;
+    height: 48px;
+    filter: drop-shadow(2px 2px 2px #000);
+}

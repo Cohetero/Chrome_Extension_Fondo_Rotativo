@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Fondo Rotativo Personalizado",
+  "version": "1.0",
+  "description": "Cambia el fondo de la nueva pestaña cada hora con imágenes locales.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": ["storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Fondo Rotativo"
+  }
+}
